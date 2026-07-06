@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taicang-kunshan-drain.peiqirui.com/sitemap.xml
